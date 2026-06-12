@@ -97,7 +97,7 @@ Questions stored in `__init__` as:
 4. Update the loop to include new question (change `range(10)` to `range(11)` etc.)
 
 ## Author
-Your Name
+Ayus
 
 ## Date
 2026
